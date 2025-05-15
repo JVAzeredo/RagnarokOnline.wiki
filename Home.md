@@ -1,7 +1,26 @@
-# Wiki de Ragnarok Online
+# Guia para Iniciantes – Servidor LATAM de Ragnarok Online
 
-Descricao da wiki
+Bem-vindo ao Ragnarok Online LATAM!
+
+Esta wiki foi criada especialmente para o lançamento do servidor latino-americano de Ragnarok Online, com o objetivo de ajudar jogadores iniciantes a entender melhor o jogo e suas mecânicas.
+As informações contidas aqui foram coletadas de fontes confiáveis, como o site oficial do jogo, a wiki internacional ou os anos de experiência dos jogadores. Nosso objetivo é oferecer um guia simples, direto e completo para quem está começando agora.
+
+Neste guia, você encontrará:
+- Dicas de Leveling (como subir de nível de forma eficiente)
+- Explicação de jargões e termos comuns usados pela comunidade
+- Locais recomendados para upar seu personagem
+- Informações sobre as classes, suas habilidades e evoluções
+- Guia de equipamentos, onde encontrá-los e como usá-los
+
+E muito mais!
+Se esta é sua primeira vez no mundo de Rune Midgard, fique tranquilo: este guia foi feito pensando em você.
+
+Boa aventura!
 
 ## Índice:
 
-1. [Exemplo de nome pagina 1](https://github.com/JVAzeredo/ragnarok_online/wiki/Primeira-P%C3%A1gina)
+1. [Introdução](https://github.com/JVAzeredo/ragnarok_online/wiki/Introducao)
+2. [Classes](https://github.com/JVAzeredo/ragnarok_online/wiki/Classes)
+3. [Leveling](https://github.com/JVAzeredo/ragnarok_online/wiki/Leveling)
+4. [Dicas](https://github.com/JVAzeredo/ragnarok_online/wiki/Dicas)
+5. [Atalhos e configurações](https://github.com/JVAzeredo/ragnarok_online/wiki/Atalhos-e-configuracoes)
