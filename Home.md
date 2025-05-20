@@ -26,3 +26,4 @@ Boa aventura!
 4. [Leveling](https://github.com/JVAzeredo/ragnarok_online/wiki/Leveling)
 5. [Dicas](https://github.com/JVAzeredo/ragnarok_online/wiki/Dicas)
 6. [Atalhos e configurações](https://github.com/JVAzeredo/ragnarok_online/wiki/Atalhos-e-configuracoes)
+7. [Jargões e termos comuns](https://github.com/JVAzeredo/ragnarok_online/wiki/Jargoes)
