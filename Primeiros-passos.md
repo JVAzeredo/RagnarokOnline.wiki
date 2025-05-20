@@ -36,6 +36,13 @@ Para baixar o jogo, siga os passos abaixo:
 1. Acesse o site oficial do jogo: [Site-Oficial](https://ro.gnjoylatam.com/pt/obtclose)
 2. No canto superior direito, clique em "Baixar o Jogo"
 
+# Informações Adicionais
+
+- Atenção ao criar seus personagens: o servidor interno que nossa comunidade está jogando é **FREYA**
+- Servidor original portanto é low rate, mas não se preocupe com as dicas de leveling e ajuda da comunidade, você não vai demorar muito para upar seu personagem.
+- O servidor do jogo é gratuito e não possui mensalidade. Você pode jogar sem pagar nada, mas existem algumas opções de compra dentro do jogo
+- Ainda nao temos muitas informações sobre compras dentro do jogo, mas sempre foram opcionais e não são necessárias para jogar todo conteudo do jogo
+
 [⬅️ Página Anterior](https://github.com/JVAzeredo/ragnarok_online/wiki)
 |
 [Próxima Página ➡️](https://github.com/JVAzeredo/ragnarok_online/wiki)
