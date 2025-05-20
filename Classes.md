@@ -2,17 +2,29 @@
 
 # Classes | Jobs
 
-![alt text](image.png)
-
 Link de referência basico: [BRO](https://browiki.org/wiki/Classes/)
 
-Essa é um introdução inicial e sobre contexto das classes do jogo. Caso queira apenas ver e escolher uma classe, você pode pular para a próxima seção.
+## Informações Básicas
+
+Essa é um introdução inicial e sobre contexto das classes do jogo. Caso queira apenas ver e escolher uma classe, você pode pular para a próxima seção. As classes são como profissões e funcionam como uma linha de evolução com habilidades exclusivas. Todos os personagens humanos em Ragnarök Online começam como Aprendizes. Após dar seus Primeiros Passos, você pode decidir seu caminho a partir do Nível de Classe 10. Uma vez escolhida, a classe não pode ser alterada, por exemplo, Arqueiro não pode trocar para Espadachim.
 
 As classes são uma parte fundamental do jogo, pois definem as habilidades e características do seu personagem. Existem várias classes disponíveis, cada uma com suas próprias especializações e estilos de jogo. Separamos as classes em três tipos:
 
-- Classes Primárias (ou normais): São as classes iniciais que nasceram com o jogo. Elas são novamente subdivididas em 2-1 e 2-2. As 2-1 são a evolução tradicional do personagem, enquanto as 2-2 são uma evolução alternativa que oferece habilidades diferentes. Essas classes tem a opção de renascer e virarem classes transcendentes (comumente chamado de transclasse), desbloqueando novas habilidades, ganhando um bonus de 25% de Hp e Sp máximos e muito mais pontos pras habilidades.
-- Classes Expandidas: São classes que você pode escolher após atingir um certo nível com sua classe primária. Elas incluem o Cavaleiro, o Paladino, o Mago de Guerra, o Arqueiro de Elite, o Assassino, o Clérigo e o Mercador.
-- Doram (Ainda nao disponível): É uma nova classe que foi introduzida em atualizações mais recentes do jogo. Ela possui habilidades únicas e um estilo de jogo diferente das classes tradicionais. Quando for incluida no jogo, iremos adicionar mais informações sobre ela.
+- Classes Primárias (ou normais): São as classes iniciais que nasceram com o jogo. Elas são novamente subdivididas em 2-1 e 2-2. As 2-1 são a evolução tradicional do personagem, enquanto as 2-2 são uma evolução alternativa que oferece habilidades diferentes. Essas classes tem a opção de renascer e virarem classes transcendentes (comumente chamado de transclasse), desbloqueando novas habilidades, ganhando muiitos bonus
+- Classes Expandidas: São classes alternativas que foram introduzidas em atualizações posteriores do jogo. Elas oferecem novas mecânicas e estilos de jogo, mas não podem renascer como transclasses
+- Doram (Ainda nao disponível): É uma nova classe que foi introduzida em atualizações mais recentes do jogo. Ela possui habilidades únicas e um estilo de jogo diferente das classes tradicionais. Quando for incluida no jogo, iremos adicionar mais informações sobre ela
+
+<ins>Transclasses</ins>
+
+Classes Transcendentais são personagens que alcançaram o nível base 99 e renasceram como Aprendizes T. Toda classe possui um Karma da vida anterior, por exemplo uma vez que você escolhe ser Noviço e renasce, não poderá mudar para Gatuno. Para se tornar uma Transclasse, será necessário completar a missão de Renascimento (explicada em uma outra seção do guia). O renascimento é um processo que permite ao jogador começar do nível 1 novamente com os seguintes benefícios:
+
+- Bônus de 25% de HP e SP e novas habilidades.
+- O personagem volta ao nível 1 de base e classe.
+- Todos os atributos retornarão para 1.
+- Recebem 100 pontos para distribuir em seus atributos no nivel 1, ao invés de 48 pontos de quando criou-se o personagem.
+- Habilidades aprendidas por missões já ficam ativas ao falar com o NPC de mudança de classe.
+
+<ins>Obs:</ins> Classes Expandidas e Dorans não podem renascer
 
 # Qual classe escolher?
 
@@ -89,15 +101,242 @@ Habilidades de destaque:
 
 Apelidos: Pala, RG
 
-# Classes Expandidas
+link de build/guia: [Build RG](https://www./)
 
-## Taekwons
+Principal classe para o uso de lanças e escudos, é uma classe de suporte e tank com bastantes habilidades em área ao evoluir para RG. Eles podem usar armaduras pesadas e escudos para aumentar sua sobrevivência, possuem alta DEF e HP, que são ainda reforçados pelas suas habilidades. Também é uma classe que revolve em torno do elemento sagrado, portanto tem várias habilidades que dão dano desse elemento
+
+Habilidades de destaque:
+
+- Toque do Oblívio (Vanishing Point): Toca a lança no alvo, causando dano físico a distância
+- Lança do Destino (Overbrand): Branda a lança, causando dano físico corpo a corpo em todos os oponentes ao seu redor
+- Devoção (Piety):Encanta a armadura do usuário e membros do grupo ao redor com a propriedade sagrado
+- Bloqueio (Guard): Adiciona a chance de bloquear um ataque físico a distância ou corpo a corpo
+- Aura Sagrada (Defending Aura): Aumenta a resistência a danos físicos a distância ao custo de reduzir as velocidades de ataque e de movimento
+- Sacrifício do Mártir (Martyr's Reckoning): Entra em estado de Mártir fazendo com que os próximos 5 ataques básicos, causem dano no seu HP máximo sacrificado (9% de HP máx) e ignora DEF do alvo
+- Redenção (Sacrifice): Conecta-se a um aliado, recebendo qualquer dano que ele sofreria com o nível da habilidade aumenta a quantidade de personagens conectados
+
+## Mago (Mage)
+
+Evoluções: Bruxo (2-1) e Sábio (2-2)
+
+Magos usam cajados para amplificar seus poderes arcanos, que combinados com um extenso conhecimento dos elementos formadores do nosso mundo, são capazes de fazer estragos devastadores em questão de segundos.
+
+Magos tendem a ter alta Inteligência e Destreza para conjurarem magias em área o mais rápido o possível, com danos devastadores. Usam vestimentas leves que reforçam suas habilidades mágicas, mas não oferecem muita proteção.
+
+As evoluções do Mago 2-1 se especializam em aumentar o dano e a área de efeito de suas magias, enquanto as evoluções 2-2 se especializam em conjurações mais rápidas e habilidades de suporte.
+
+### Bruxo (Wizard) | Arquimago (High Wizard) | Arcanos (Warlock)
+
+Apelidos: Não tem (Arcano ou Warlock mesmo)
+
+link de build/guia: [Build Arcano](https://www./)
+
+Texto
+
+Habilidades de destaque:
+
+-  (): 
+-  (): 
+-  (): 
+-  (): 
+-  (): 
+
+### Sábio (Sage) | Professor (Scholar) | Feiticeiro (Sorcerer)
+
+Apelidos: Sorc (Normalmente se usa o nome da classe mesmo)
+
+link de build/guia: [Build Feiticeiro](https://www./)
+
+Texto
+
+Habilidades de destaque:
+
+-  (): 
+-  (): 
+-  (): 
+-  (): 
+-  (): 
+
+## Mercador (Merchant)
+
+
+
+### Ferreiro (Blacksmith) | Mestre-Ferreiro (Mastersmith) | Mecânico (Mechanic)
+
+Apelidos: Não tem (Mecânico ou Mechanic mesmo)
+
+link de build/guia: [Build Mecânico](https://www./)
+
+Texto
+
+Habilidades de destaque:
+
+-  (): 
+-  (): 
+-  (): 
+-  (): 
+-  (): 
+
+### Alquimista (Alchemist) | Criador (Biochemist) | Bioquímico (Geneticist)
+
+Apelidos: Criador, Biolo, Genetic
+
+link de build/guia: [Build Bioquímico](https://www./)
+
+Texto
+
+Habilidades de destaque:
+
+-  (): 
+-  (): 
+-  (): 
+-  (): 
+-  (): 
+
+## Noviço (Acolyte)
+
+
+
+### Sacerdote (Priest) | Sumo Sacerdote (High Priest) | Arcebispos (Arch Bishop)
+
+Apelidos: AB, Sumo, Sacer
+
+link de build/guia: [Build AB](https://www./)
+
+Texto
+
+Habilidades de destaque:
+
+-  (): 
+-  (): 
+-  (): 
+-  (): 
+-  (): 
+
+### Monge (Monk) | Mestre (Champion) | Shura (Sura)
+
+Apelidos: Shura, Monk
+
+link de build/guia: [Build Shura](https://www./)
+
+Texto
+
+Habilidades de destaque:
+
+-  (): 
+-  (): 
+-  (): 
+-  (): 
+-  (): 
+
+## Arqueiro (Archer)
+
+
+
+### Caçador (Hunter) | Atirador de Elite (Sniper) | Sentinelas (Ranger)
+
+Apelidos: Ranger, Sentinela, Sniper
+
+link de build/guia: [Build Sentinela](https://www./)
+
+Texto
+
+Habilidades de destaque:
+
+-  (): 
+-  (): 
+-  (): 
+-  (): 
+-  (): 
+
+### Bardo ou Odalisca (Bard or Dancer) | Menestrel ou Cigana (Minstrel or Gypsy) | Trovador ou Musa (Maestro or Wanderer)
+
+Apelidos: Não tem (Trovador/Musa ou Maestro/Wanderer mesmo)
+
+link de build/guia: [Build Trovador](https://www./)
+
+Texto
+
+Habilidades de destaque:
+
+-  (): 
+-  (): 
+-  (): 
+-  (): 
+-  (): 
+
+## Gatuno (Thief)
+
+
+
+### Mercenário (Assassin) | Algoz (Assassin Cross) | Sicário (Guillotine Cross)
+
+Apelidos: Sinx, Guillotine, Sicário, Algoz
+
+link de build/guia: [Build Sinx](https://www./)
+
+Texto
+
+Habilidades de destaque:
+
+-  (): 
+-  (): 
+-  (): 
+-  (): 
+-  (): 
+
+### Arruaceiro (Rogue) | Desordeiro (Stalker) | Renegado (Shadow Chaser)
+
+Apelidos: SC, Renegado, Desordeiro, Stalker
+
+link de build/guia: [Build Renegado](https://www./)
+
+Texto
+
+Habilidades de destaque:
+
+-  (): 
+-  (): 
+-  (): 
+-  (): 
+-  (): 
+
+# Classes Expandidas
+## Taekwon (TaeKwon Kid)
+
+
 
 ### Mestres Taekwons (Star Gladiator) | Mestres Estelares (Star Emperor)
 
-Apelidos: Taekwon, MTK, SG, SE
+Apelidos: SG, SE, MTK, Taekwon
+
+link de build/guia: [Build SE](https://www./)
+
+Texto
+
+Habilidades de destaque:
+
+-  (): 
+-  (): 
+-  (): 
+-  (): 
+-  (): 
 
 ### Espiritualista (Soul Linker) | Ceifadores de Almas (Soul Reaper)
+
+Apelidos: SL, SR, Espiritualista
+
+link de build/guia: [Build SL](https://www./)
+
+Texto
+
+Habilidades de destaque:
+
+-  (): 
+-  (): 
+-  (): 
+-  (): 
+-  (): 
 
 ## Ninja (Ninja)
 
