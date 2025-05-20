@@ -2,6 +2,8 @@
 
 # Classes | Jobs
 
+![alt text](image.png)
+
 Link de referência basico: [BRO](https://browiki.org/wiki/Classes/)
 
 Essa é um introdução inicial e sobre contexto das classes do jogo. Caso queira apenas ver e escolher uma classe, você pode pular para a próxima seção.
