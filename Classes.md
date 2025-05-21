@@ -159,7 +159,11 @@ Habilidades de destaque:
 
 ## Mercador (Merchant)
 
+Mercadores não possuem muita aptidão para batalhas antes de evoluirem mais um pouco, porém apresentam habilidades únicas de comércio, movimentam a economia com seus carrinhos cheios de itens e suas lojas com tudo que se pode desejar
 
+Mercadores apresentam habilidades únicas de comércio e possuem capacidade elevadissima com suas habilidades e carrinho. Única classe que pode criar lojas para vender itens. Possuem habilidades para maximizar o valor de venda e para reduzir o custo de compra. Costumam upar os niveis iniciais em grupo ou devagar com ataques normais, até que sigam com suas evoluções, quando aprendem habilidades mais ofensivas.
+
+As evoluções do Mercador 2-1 se especializam em aumentar o dano e velocidade de ataque principalmente com machados, em sua terceira classe podem também usar um robô gigante para ajudar no combate (Mecha). Já suas evoluções 2-2 são bem versáteis, com altos danos tanto em um alvo como em múltiplos, especializam também em criação de Homunculos (pets para combate).
 
 ### Ferreiro (Blacksmith) | Mestre-Ferreiro (Mastersmith) | Mecânico (Mechanic)
 
@@ -195,7 +199,11 @@ Habilidades de destaque:
 
 ## Noviço (Acolyte)
 
+Noviços são abençoados com o poder de curar e aumentar os poderes e de si próprios e de seus companheiros de batalha. Dedicados a tornar o mundo um lugar melhor, dão apoio a outras pessoas ou pelas próprias mãos, livrando o mundo das legiões de monstros das Trevas.
 
+Noviços dependem muito da linha evolutiva que vão serguir. Sua linha 2-1 é mais focada em inteligência para conjurar curas potentes e diversos buffs, enquanto a linha 2-2 costumam ser a linha de frente das batalhas, fazendo builds de vitalidade para tankar ou de força para danos devastadores.
+
+Como dito antes as evoluções do Mago 2-1 se especializam em cura e suporte, enquanto as evoluções 2-2 poder ser tanks ou DPS.
 
 ### Sacerdote (Priest) | Sumo Sacerdote (High Priest) | Arcebispos (Arch Bishop)
 
@@ -231,7 +239,11 @@ Habilidades de destaque:
 
 ## Arqueiro (Archer)
 
+Arqueiros são hábeis atiradores, destacando-se pela enorme precisão e rapidez com o arco e flecha. Conseguem abater seus inimigos a longas distâncias, antes mesmo de serem notados. Sempre determinados a aprimorar sua maestria com o arco e flecha, os arqueiros possuem habilidades específicas para esta arma, que aumenta não só sua destreza, como também a agilidade.
 
+Arqueiros tendem a ter alta Destreza e Agilidade para aumentar ao máximo seu dano com arcos. Usam vestimentas leves que reforçam sua agilidade, mas não oferecem muita proteção. São classes muito versáteis devido ao acesso a todos os elementos do jogo somente mudando o tipo de flecha equipada.
+
+As evoluções do Arqueiro 2-1 se especializam em aumentar o dano e velocidade de ataque, enquanto as evoluções 2-2 se especializam em suporte, tendo acesso a todos tipo buffs, até mesmo para experiência.
 
 ### Caçador (Hunter) | Atirador de Elite (Sniper) | Sentinelas (Ranger)
 
@@ -267,7 +279,11 @@ Habilidades de destaque:
 
 ## Gatuno (Thief)
 
+Gatunos destacam-se pela agilidade sem igual. São mestres da esquiva e especialistas em ataques rápidos com as adagas, sendo capazes de eliminar seus oponentes com uma velocidade espetacular. Dificilmente são acertados em batalha e são capazes de se esconder dos inimigos camuflando-se no ambiente. São especialistas nas artes do veneno e podem fazer uso de boas armaduras, espadas de uma mão, e até mesmo arco e flecha.
 
+Gatunos tendem a ter alta Agilidade para atacarem o mais rápido o possível e terem quantidades altas de esquiva. Usam vestimentas leves ou armaduras leves, dependendo de sua preferência ou build.
+
+As evoluções do Gatuno 2-1 se especializam em aumentar o dano e a potência de seus venenos, enquanto as evoluções 2-2 são um caso a parte, elas tem diversas builds para seguir, sendo de dano mágico, a distancia com arcos ou até de perto com ataques furtivos. Em geral suas evoluções 2-1 são mais voltadas a dano e as 2-2 a serem disruptivas aos oponentes, com habilidades de controle e dano inesperadas.
 
 ### Mercenário (Assassin) | Algoz (Assassin Cross) | Sicário (Guillotine Cross)
 
