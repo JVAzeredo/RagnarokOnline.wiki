@@ -10,9 +10,9 @@ Essa é um introdução inicial e sobre contexto das classes do jogo. Caso queir
 
 As classes são uma parte fundamental do jogo, pois definem as habilidades e características do seu personagem. Existem várias classes disponíveis, cada uma com suas próprias especializações e estilos de jogo. Separamos as classes em três tipos:
 
-- Classes Primárias (ou normais): São as classes iniciais que nasceram com o jogo. Elas são novamente subdivididas em 2-1 e 2-2. As 2-1 são a evolução tradicional do personagem, enquanto as 2-2 são uma evolução alternativa que oferece habilidades diferentes. Essas classes tem a opção de renascer e virarem classes transcendentes (comumente chamado de transclasse), desbloqueando novas habilidades, ganhando muiitos bonus
-- Classes Expandidas: São classes alternativas que foram introduzidas em atualizações posteriores do jogo. Elas oferecem novas mecânicas e estilos de jogo, mas não podem renascer como transclasses
-- Doram (Ainda nao disponível): É uma nova classe que foi introduzida em atualizações mais recentes do jogo. Ela possui habilidades únicas e um estilo de jogo diferente das classes tradicionais. Quando for incluida no jogo, iremos adicionar mais informações sobre ela
+- <ins>Classes Primárias (ou normais):</ins> São as classes iniciais que nasceram com o jogo. Elas são novamente subdivididas em 2-1 e 2-2. As 2-1 são a evolução tradicional do personagem, enquanto as 2-2 são uma evolução alternativa que oferece habilidades diferentes. Essas classes tem a opção de renascer e virarem classes transcendentes (comumente chamado de transclasse), desbloqueando novas habilidades, ganhando muiitos bonus
+- <ins>Classes Expandidas:</ins> São classes alternativas que foram introduzidas em atualizações posteriores do jogo. Elas oferecem novas mecânicas e estilos de jogo, mas não podem renascer como transclasses
+- <ins>Doram (Ainda nao disponível):</ins> É uma nova classe que foi introduzida em atualizações mais recentes do jogo. Ela possui habilidades únicas e um estilo de jogo diferente das classes tradicionais. Quando for incluida no jogo, iremos adicionar mais informações sobre ela
 
 <ins>Transclasses</ins>
 
@@ -131,15 +131,17 @@ Apelidos: Não tem (Arcano ou Warlock mesmo)
 
 link de build/guia: [Build Arcano](https://www./)
 
-Texto
+Ramificação da classe Mago especializada em alto dano em área (AoE), porém são extremamente frágeis. Podem se especializar em diferentes magias elementais dos atributos água, fogo, vento, terra ou fantasma. Possuem alta INT e DEX para maximizar o dano mágico (M.ATAQ) e suas armas principais são os cajados.
 
 Habilidades de destaque:
 
--  (): 
--  (): 
--  (): 
--  (): 
--  (): 
+- Amplificação Mística (Mystical Amplification): Aumenta o ataque mágico da próxima magia ofensiva em até 50%
+- Dreno de Alma (Soul Drain): Aumenta o SP máximo, além de drenar o SP de monstros derrotados
+- Nevasca (Storm Gust): Cria uma intensa tempestade de neve por 4,5 segundos numa área, causando dano mágico de propriedade Água. Oponentes são empurrados para trás e terão a podem ser congelados.
+- Esquife de Gelo (Jack Frost): Levanta esquifes de gelo contra um alvo para causar dano mágico de propriedade Água na área ao redor dele.
+- Meteoro Escarlate (Crimson Rock): Abre passagem para a queda de um meteoro, causando dano mágico de propriedade Fogo no alvo e em todos ao redor.
+- Corrente Elétrica (Chain Lightning): Cria uma sequência de correntes energizadas para causar dano mágico de propriedade Vento no alvo. A corrente atinge oponentes ao redor a cada sequência, um de cada vez.
+- Abalo Sísmico (Earth Strain): Inicia um tremor no ponto selecionado, levantando espetos que percorrem o solo em linha reta. Causa dano mágico de propriedade Terra nos oponentes atingidos.
 
 ### Sábio (Sage) | Professor (Scholar) | Feiticeiro (Sorcerer)
 
@@ -147,15 +149,18 @@ Apelidos: Sorc (Normalmente se usa o nome da classe mesmo)
 
 link de build/guia: [Build Feiticeiro](https://www./)
 
-Texto
+Embora não tenha o poder mágico bruto que a ramificação 2-1 possui, esta classe se mostra incrivelmente versátil, possuindo habilidades de dano, suporte, controle de grupo. Conhecida também por conseguir encantar as armas da party com propriedades elementais temporariamente e defender de danos em area inimigos. Ao evoluir para Feiticeiros, seus buffs em área ficam ainda mais poderosos, além de terem acesso à magias de dano em área e a invocações, que ajudam em combate e dão bônus ao seu dono.
 
 Habilidades de destaque:
 
--  (): 
--  (): 
--  (): 
--  (): 
--  (): 
+- Encantar com [ Chama|Geada|Ventania|Terremoto ] Encanta a arma do alvo com propriedade [ Fogo|Agua|Vento|Terra ] e garante um bônus nos danos mágicos desse elemento.
+- Lanças Duplas (Double Casting): Concede a chance de repetir a magia no mesmo nível ao atacar com Lanças de Gelo, Lanças de Fogo e Relâmpago.
+- Desejo Arcano (): Ao realizar ataques físicos, autoconjura a magia selecionada na metade do nível de [Desejo Arcano] aprendido e consumirá mais SP que o normal.
+- Proteger Terreno (Magnetic Earth): Protege o terreno de certas habilidades, anulando e impedindo a conjuração de habilidades de solo, incluindo de aliados.
+- Sifão de Alma (Soul Siphon): Aquece a alma do alvo, criando uma chance de drenar todo o SP. Em caso de falha, o efeito será aplicado no usuário.
+- Tornado (Extreme Vacuum): Cria uma área que puxa adversários próximos, tornando-os imóveis temporariamente.
+- Invocar Varuna (Call Aqua): Desperta o espírito do oceano, Varuna, que concede bônus especiais para seu mestre. Manter o elemental vivo drena SP a cada 10 segundos.
+- Onda Psíquica (Psychic Wave):Libera energia psíquica para criar em ondas, causando dano mágico de propriedade Neutro na área selecionada. A propriedade da magia pode ser alterada de acordo com o Elemental invocado
 
 ## Mercador (Merchant)
 
