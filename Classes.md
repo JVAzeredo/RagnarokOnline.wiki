@@ -323,6 +323,13 @@ Habilidades de destaque:
 -  (): 
 
 # Classes Expandidas
+
+
+## Ninja (Ninja)
+
+### Kagerou (Kagerou) | Oboro (Oboro)
+
+
 ## Taekwon (TaeKwon Kid)
 
 
@@ -358,10 +365,6 @@ Habilidades de destaque:
 -  (): 
 -  (): 
 -  (): 
-
-## Ninja (Ninja)
-
-### Kagerou (Kagerou) | Oboro (Oboro)
 
 ## Justiceiro (Gunslinger) | Insurgente (Rebel)
 
