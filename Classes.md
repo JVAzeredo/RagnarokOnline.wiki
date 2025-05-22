@@ -324,10 +324,60 @@ Habilidades de destaque:
 
 # Classes Expandidas
 
+As classes expandidas são classes alternativas que foram introduzidas em atualizações posteriores do jogo e por essa razão podem ou não seguir de forma diferente das classes apresentadas anteriormente. Os ninjas por exemplo, só tem uma opção de evolução, mas assim como foi com Bardos e Odaliscas, o sexo escolhido no momento de criação do personagem, define algumas habilidades extras que seu personagem terá. Já os Taekwons, possuem duas evoluções exatamente como todas as outras. Os Justiceiros só possuem uma evolução e não tem diferenciação por sexo.
+
+Em resumo, caso decida por uma classe expandida, você terá que dar uma olhada com mais calma e atenção em como ela funciona. As diferenças não são tão grandes, mas existem.
+
+CUIDADO: Todas as classes expandidas estão disponíveis no lançamento, MAS apenas Ninja tem suas evoluções disponíveis. Caso tenha duvida da data, pergunte para a comunidade ou olhe no [Roadmap do servidor](https://www.gnjoylatam.com/pt/2025serviceroadmap)
 
 ## Ninja (Ninja)
 
+Baseados nos guerreiros das sombras do Japão feudal, os Ninjas são habitantes da escuridão e adeptos às artes de arremesso de projéteis. Eles utilizam sua rapidez e versatilidade como principal arma. Possuem uma grande perícia em lutas corporais, armas de arremesso e habilidades mágicas. Ao atingirem o nível adequado, homens podem evoluir para Kagerou e mulheres, para Oboro.
+
+Ninjas tendem a ter se especializar dependo do sexo, pois ao evoluirem as habilidades extras de Kagerou dão mais suporte ao corpo a corpo ou kunais/shurikens, enquanto as de Oboro se especializam em dano mágico e atrapalhar oponentes. Não é necessário ser de um sexo específico para seguir uma build, mas para iniciantes tirarem proveito máximo de seu personagem, é recomendado que sigam o caminho indicado
+
+Obs: Builds de Ninjas também podem ser chamadas por nomes especificos Ninpou para as mágicas, Taijustsu para as corpo a corpo e Togatana para as de arremeso. É um pouco mais raro, mas é possível usar esse termo.
+
+Builds corpo a corpo (Taijustsu): Costumam ter alta força e vitalidade. Caso sigam para ataques básicos, colocam um pouco de agilidade.<br/>
+Builds Mágicas (Ninpou) : Costumam ter alta inteligência e destreza, para conjurações rápidas e danos altos.<br/>
+Builds de Arremesso (Togatana): Costumam ter alta força, agilidade e destreza para danos continuos com os arremessos.<br/>
+
 ### Kagerou (Kagerou) | Oboro (Oboro)
+
+Apelidos: Não tem (Kagerou ou Oboro mesmo)
+
+link de build/guia: [Build Kagerou](https://www./)
+link de build/guia: [Build Oboro](https://www./)
+
+Os clãs Kagerou e Oboro já foram conhecidos como a mão direita e a mão esquerda do Senhor Feudal em Amatsu. Eles demonstravam uma destreza assustadora, completando cada tarefa com rapidez e precisão. Talvez devido às habilidades excepcionais de Kagerou e Oboro, eles foram banidos de Amatsu pelo Senhor Feudal, que passou a temê-los. Traídos pelo Senhor Feudal, diz-se que Kagerou e Oboro se esconderam nas sombras da história. Décadas se passaram desde então. Um novo grupo de clãs, autodenominado "Clã Ninja", surgiu em Amatsu e vem conquistando poder ao longo dos anos. Há rumores de que os Jounins do clã ensinarão aos ninjas experientes, que passarem no teste secreto, os costumes de Kagerou e Oboro.
+
+Kagerous se destacam por 3 especialidades: ajudar seus aliados, atrapalhar os inimigos e remover a capacidade de reflexão.<br/>
+As Oboros surgiram focadas para as guerras, desestabilizando estratégias de grandes clãs. Especializam-se em fazer com que habilidades de cura causem dano em seus alvos, prejudicando drasticamente os inimigos que estejam com suporte.
+
+Habilidades de destaque:
+
+-  Ninja:
+   -  Pétalas Flamejantes (Flaming Petals): Atira pétalas de cerejeira para causar 90% de dano mágico por pétala no alvo. Aumentar o nível da habilidade adiciona mais pétalas no ataque.
+   -  Arremessar Kunai (Throw Kunai): Atira uma kunai para causar dano físico a distância.
+   -  Arremessar Huuma Shuriken (Throw Huuma Shuriken): Lança o Shuriken Huuma no alvo, atingindo oponentes ao redor dele. Um arremesso pode atingir o alvo inúmeras vezes, causando dano físico a distância.
+   -  Troca de Pele (Cicada Skin Shed): Permite recuar 7 células para bloquear um dano físico à distância ou corpo a corpo.
+   -  Ataque Mortal (	Killing Stroke): Enquanto tiver Aura Ninja, aproxima-se rapidamente do alvo e desfere dano físico a distância deixando o usuário com 1% de HP (ignora a esquiva). O número de golpes causado é influenciado pelo número de esquivas dadas por Imagem Falsa.
+
+-  Comuns a ambas evoluções:
+   -  Clone das Sombras (Illusion-Shadow): Ativa um genjutsu para recuar enquanto cria um clone parecido com um Shinobi que distrai inimigos.
+   -  Purificação da Alma (Pure Soul): Limpa a alma de pensamentos ruins, criando uma chance de não receber dano por 10 segundos. Habilidade é cancelada ao mover-se ou receber dano. Enquanto estiver ativa, o HP e SP serão regenerados por segundo. Alguns debuffs são removidos.
+   -  Turbilhão de Pétalas (Swirling Petal): Combina pétalas de cerejeira no Shuriken Huuma. Causa dano físico a distância no alvo e nos oponentes 7x7 células ao redor dele.
+   -  Inspiração (16th Night): Buff que aumenta o ATQM, elimina a conjuração fixa de habilidades e reduz pela metade a conjuração variável do usuário.
+
+-  Específicas de Kagerou:
+   -  Vazio das Sombras (Empty Shadow): Invoca uma magia para desativar efeitos de reflexão de dano. Enquanto estiver ativa, alvos que tentarem conjurar alguma habilidade de reflexão terão uma pequena chance de falha.
+   -  Esmagamento Sombrio (Shadow Trampling): Revela alvos do esconderijo e os mantém imóveis, sendo impedidos de conjurar habilidades.
+   -  Contrato das Sombras (Shadow Warrior): Contrata um Guerreiro das Sombras para melhorar sua técnica de batalha. Enquanto ativo, consome 1 de SP por segundo e ganha a habilidade Ataque Duplo e +20% de dano com Kunai Explosiva, Turbilhão de Kunais, Impacto Cruzado e Turbilhão de Pétalas.
+
+-  Específicas de Oboro:
+   -  Luar Sinistro (Ominous Moonlight): Usa o poder da lua no alvo para converter qualquer habilidade de regeneração de HP em dano. Os valores que seriam recuperados causarão metade do dano.
+   -  Distorção Crescente (Distorted Crescent): Usa o poder da lua para distorcer valores de ATQ e ATQM. O ATQ é influenciado pelo HP do alvo e valores de ATQM, pelo SP dele.
+   -  Ilusão do Luar (Moonlight Fantasy): Usa a ilusão da lua para alterar aleatoriamente os valores de HP e SP. Enquanto ativa, personagens que receberem ataques mágicos refletirão o dano em uma área de 7x7 células.
 
 
 ## Taekwon (TaeKwon Kid)
