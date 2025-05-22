@@ -356,28 +356,28 @@ As Oboros surgiram focadas para as guerras, desestabilizando estratégias de gra
 
 Habilidades de destaque:
 
--  Ninja:
-   -  Pétalas Flamejantes (Flaming Petals): Atira pétalas de cerejeira para causar 90% de dano mágico por pétala no alvo. Aumentar o nível da habilidade adiciona mais pétalas no ataque.
-   -  Arremessar Kunai (Throw Kunai): Atira uma kunai para causar dano físico a distância.
-   -  Arremessar Huuma Shuriken (Throw Huuma Shuriken): Lança o Shuriken Huuma no alvo, atingindo oponentes ao redor dele. Um arremesso pode atingir o alvo inúmeras vezes, causando dano físico a distância.
-   -  Troca de Pele (Cicada Skin Shed): Permite recuar 7 células para bloquear um dano físico à distância ou corpo a corpo.
-   -  Ataque Mortal (	Killing Stroke): Enquanto tiver Aura Ninja, aproxima-se rapidamente do alvo e desfere dano físico a distância deixando o usuário com 1% de HP (ignora a esquiva). O número de golpes causado é influenciado pelo número de esquivas dadas por Imagem Falsa.
+- Ninja:
+  - Pétalas Flamejantes (Flaming Petals): Atira pétalas de cerejeira para causar 90% de dano mágico por pétala no alvo. Aumentar o nível da habilidade adiciona mais pétalas no ataque.
+  - Arremessar Kunai (Throw Kunai): Atira uma kunai para causar dano físico a distância.
+  - Arremessar Huuma Shuriken (Throw Huuma Shuriken): Lança o Shuriken Huuma no alvo, atingindo oponentes ao redor dele. Um arremesso pode atingir o alvo inúmeras vezes, causando dano físico a distância.
+  - Troca de Pele (Cicada Skin Shed): Permite recuar 7 células para bloquear um dano físico à distância ou corpo a corpo.
+  - Ataque Mortal (Killing Stroke): Enquanto tiver Aura Ninja, aproxima-se rapidamente do alvo e desfere dano físico a distância deixando o usuário com 1% de HP (ignora a esquiva). O número de golpes causado é influenciado pelo número de esquivas dadas por Imagem Falsa.
 
--  Comuns a ambas evoluções:
-   -  Clone das Sombras (Illusion-Shadow): Ativa um genjutsu para recuar enquanto cria um clone parecido com um Shinobi que distrai inimigos.
-   -  Purificação da Alma (Pure Soul): Limpa a alma de pensamentos ruins, criando uma chance de não receber dano por 10 segundos. Habilidade é cancelada ao mover-se ou receber dano. Enquanto estiver ativa, o HP e SP serão regenerados por segundo. Alguns debuffs são removidos.
-   -  Turbilhão de Pétalas (Swirling Petal): Combina pétalas de cerejeira no Shuriken Huuma. Causa dano físico a distância no alvo e nos oponentes 7x7 células ao redor dele.
-   -  Inspiração (16th Night): Buff que aumenta o ATQM, elimina a conjuração fixa de habilidades e reduz pela metade a conjuração variável do usuário.
+- Comuns a ambas evoluções:
+  - Clone das Sombras (Illusion-Shadow): Ativa um genjutsu para recuar enquanto cria um clone parecido com um Shinobi que distrai inimigos.
+  - Purificação da Alma (Pure Soul): Limpa a alma de pensamentos ruins, criando uma chance de não receber dano por 10 segundos. Habilidade é cancelada ao mover-se ou receber dano. Enquanto estiver ativa, o HP e SP serão regenerados por segundo. Alguns debuffs são removidos.
+  - Turbilhão de Pétalas (Swirling Petal): Combina pétalas de cerejeira no Shuriken Huuma. Causa dano físico a distância no alvo e nos oponentes 7x7 células ao redor dele.
+  - Inspiração (16th Night): Buff que aumenta o ATQM, elimina a conjuração fixa de habilidades e reduz pela metade a conjuração variável do usuário.
 
--  Específicas de Kagerou:
-   -  Vazio das Sombras (Empty Shadow): Invoca uma magia para desativar efeitos de reflexão de dano. Enquanto estiver ativa, alvos que tentarem conjurar alguma habilidade de reflexão terão uma pequena chance de falha.
-   -  Esmagamento Sombrio (Shadow Trampling): Revela alvos do esconderijo e os mantém imóveis, sendo impedidos de conjurar habilidades.
-   -  Contrato das Sombras (Shadow Warrior): Contrata um Guerreiro das Sombras para melhorar sua técnica de batalha. Enquanto ativo, consome 1 de SP por segundo e ganha a habilidade Ataque Duplo e +20% de dano com Kunai Explosiva, Turbilhão de Kunais, Impacto Cruzado e Turbilhão de Pétalas.
+- Específicas de Kagerou:
+  - Vazio das Sombras (Empty Shadow): Invoca uma magia para desativar efeitos de reflexão de dano. Enquanto estiver ativa, alvos que tentarem conjurar alguma habilidade de reflexão terão uma pequena chance de falha.
+  - Esmagamento Sombrio (Shadow Trampling): Revela alvos do esconderijo e os mantém imóveis, sendo impedidos de conjurar habilidades.
+  - Contrato das Sombras (Shadow Warrior): Contrata um Guerreiro das Sombras para melhorar sua técnica de batalha. Enquanto ativo, consome 1 de SP por segundo e ganha a habilidade Ataque Duplo e +20% de dano com Kunai Explosiva, Turbilhão de Kunais, Impacto Cruzado e Turbilhão de Pétalas.
 
--  Específicas de Oboro:
-   -  Luar Sinistro (Ominous Moonlight): Usa o poder da lua no alvo para converter qualquer habilidade de regeneração de HP em dano. Os valores que seriam recuperados causarão metade do dano.
-   -  Distorção Crescente (Distorted Crescent): Usa o poder da lua para distorcer valores de ATQ e ATQM. O ATQ é influenciado pelo HP do alvo e valores de ATQM, pelo SP dele.
-   -  Ilusão do Luar (Moonlight Fantasy): Usa a ilusão da lua para alterar aleatoriamente os valores de HP e SP. Enquanto ativa, personagens que receberem ataques mágicos refletirão o dano em uma área de 7x7 células.
+- Específicas de Oboro:
+  - Luar Sinistro (Ominous Moonlight): Usa o poder da lua no alvo para converter qualquer habilidade de regeneração de HP em dano. Os valores que seriam recuperados causarão metade do dano.
+  - Distorção Crescente (Distorted Crescent): Usa o poder da lua para distorcer valores de ATQ e ATQM. O ATQ é influenciado pelo HP do alvo e valores de ATQM, pelo SP dele.
+  - Ilusão do Luar (Moonlight Fantasy): Usa a ilusão da lua para alterar aleatoriamente os valores de HP e SP. Enquanto ativa, personagens que receberem ataques mágicos refletirão o dano em uma área de 7x7 células.
 
 
 ## Taekwon (TaeKwon Kid)
