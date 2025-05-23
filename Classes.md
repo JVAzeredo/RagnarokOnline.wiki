@@ -379,28 +379,66 @@ Habilidades de destaque:
   - Distorção Crescente (Distorted Crescent): Usa o poder da lua para distorcer valores de ATQ e ATQM. O ATQ é influenciado pelo HP do alvo e valores de ATQM, pelo SP dele.
   - Ilusão do Luar (Moonlight Fantasy): Usa a ilusão da lua para alterar aleatoriamente os valores de HP e SP. Enquanto ativa, personagens que receberem ataques mágicos refletirão o dano em uma área de 7x7 células.
 
+## Justiceiro (Gunslinger) | Insurgente (Rebel)
+
+Apelidos: Não tem (Insurgente ou Justiceiro mesmo)
+
+link de build/guia: [Build Insurgente](https://www./)
+
+ATENÇÃO: A evolução para Justiceiro já está disponível, mas a evolução para Insurgente só será liberada Julho/2025 em de acordo com o [Roadmap](https://www.gnjoylatam.com/pt/2025serviceroadmap) de pré lançamento.
+
+Os Justiceiros são os heróis da revolução industrial da república de Schwartzwald, ganhando esta reputação por terem se rebelado contra o sistema vigente, exigindo justiça para os assassinos que foram trocados por guardiões nas guerras entre senhores de castelo. Aproveitando a tecnologia do continente e da cidade do aço, os Justiceiros são os únicos que podem usar armas de fogo, como revólveres, espingardas e rifles, cada uma com sua característica própria.
+
+Da revolução nascem os primeiros justiceiros e após intensas rebeliões na República, alguns rebeldes ganharam notoriedade, tornando-se líderes natos da insurreição.  Daí surgiram os Insurgentes, um grupo armado com mais sofisticação que sua classe anterior - que havia nascido da simples indignação popular. Agora, ocupando um espaço visível na influência política de Schwartzwald, o maior desafio dos Insurgentes será evitar que se tornem aquilo que eles mais combateram no passado.
+
+Habilidades de destaque:
+
+- Desperado (Desperado): Gira com a pistola, causando dano físico a distância em até 10 vezes nos alvos próximos.
+- Rastrear o Alvo (Tracking): Mira em um alvo para causar dano físico a distância. Requer pistola ou rifle.
+- Ataque Gatling (Gatling Fever): Aumenta a velocidade de ataque (10%) e adiciona +120 ATQ. Durante esse estado, reduz a esquiva e 50% da velocidade de movimento. Requer metralhadora
+- Expurgar (Round Trip): Atira enquanto gira em torno de si, causando dano físico a distância e empurra oponentes para trás, se colidirem contra um obstáculo da dano extra. Requer metralhadora e consome 5 projéteis
+- Reação Ilimitada (Eternal Chain): Consome 1 moeda para conceder a chance de disparar um projétil adicional ao realizar ataques físicos a distância. Pode ser usada com qualquer arma de fogo.
+- Explosão Antimatéria (Anti-Material Blast): Atira 1 projétil para causar dano físico a distância. Tem chance de infligir um efeito que reduz a resistência a raça Humano do alvo. Requer rifle.
+- Arremessar Granada (Howling Mine): Atira 1 Granada Aderente no alvo para causar dano físico a distância de acordo com a propriedade da munição. A granada ficará presa no alvo por 50 segundos e durante esse tempo, é possível usar Ignição para causar dano extra de propriedade Fogo no alvo e oponentes ao redor dele. Rquer Lança-Granadas e 1 Granada Aderente.
+- Lançar Míssil (Dragon Tail): Lança um míssil causando dano físico a distância no alvo e em oponentes ao redor dele. Requer Lança-Granadas.
 
 ## Taekwon (TaeKwon Kid)
 
+Praticantes da arte marcial conhecida como Taekwondo, eles são especializados em usar diferentes tipos de chutes para acabar com seus oponentes. Por causa disso, os Taekwons não podem equipar nenhum tipo de arma. Quando passam de nível, ganham um buff temporário de Bênção e Aumentar Agilidade (10 min). Podem evoluir para Mestres Taekwons ou Espiritualistas.
 
+Habilidades de destaque:
+
+- Corrida (Sprint): Corre em linha reta até atingir um obstáculo. Cada nível garante um bônus de ATQ se o usuário estiver sem arma. Acima do nível 7, ativar e reativar a habilidade enquanto estiver sem arma, fornecerá o estado de Cólera (FOR +10).
+- Brisa Leve (Mild Wind): Encanta temporariamente os ataques físicos com uma propriedade escolhida. Estun, Estin e Esma causarão dano mágico de acordo com a propriedade escolhida
+- Cambalhota (Tumbling): Concede 20% de chance de bloquear ataques físicos a distância e ataques mágicos, incluindo magias de área. Enquanto Cólera estiver ativa, também bloqueia ataques físicos de corpo a corpo.
+- Chute Aéreo (Flying Kick): Pula instantaneamente no alvo, causando dano físico e cancelando alguns efeitos. Não pode ser usada por Espiritualistas e Ceifadores de Almas
 
 ### Mestres Taekwons (Star Gladiator) | Mestres Estelares (Star Emperor)
+
+ATENÇÃO: A evolução para Mestre Taekwon já está disponível, mas a evolução para Mestre Estelare só será liberada Fevereiro/2026 em de acordo com o [Roadmap](https://www.gnjoylatam.com/pt/2025serviceroadmap) de pré lançamento.
 
 Apelidos: SG, SE, MTK, Taekwon
 
 link de build/guia: [Build SE](https://www./)
 
-Texto
+Dentre os lutadores que alinham o poder do Sol, da Lua e das Estrelas, um Mestre Estelar viajou pelo mundo em busca de ampliar seus conhecimentos para além dos já conhecidos. Durante sua jornada, o Mestre Estelar conseguiu entender que não existem limitações entre o Sol, a Lua e as Estrelas podendo estender seu poder ao Universo inteiro, com isso, ele fundou um centro de treinamento no topo do monte Mjolnir e o batizou de Bosque Meteoro. Assim, o Mestre Estelar poderá repassar suas descobertas para os Mestres Taekwons interessados nos poderes universais.
+
+Mestres Estelares possuem dois tipos de build basicamente: Uso de habilidades e ataques básicos. O uso de habilidades é voltado para as habilidades solares e lunares, enquanto os ataques básicos são voltados para as habilidades estelares. Todas as builds possuem alta Força para dano e Vitalidade para sobrevivência. As build estelares podem diminuir um pouco a Força para investir em velocidade e crítico.
 
 Habilidades de destaque:
 
--  (): 
--  (): 
--  (): 
--  (): 
--  (): 
+- Percepção Solar, Lunar e Estelar (Solar, Lunar and Stellar Perception): Marca permanentemente o mapa com um alinhamento solar, lunar ou estelar. Apenas 1 mapa pode ser alinhado por nível, totalizando 3 mapas diferentes.
+- Calor [Solar|Lunar|Estelar ]: No mapa [ Solar|Lunar|Estelar ], cria uma forte onda de calor ao redor do personagem, causando 100% de dano físico e empurrando monstros que se aproximarem.
+- Sombra Solar, Lunar e Estelar(Solar, Lunar and Stellar Shadow): Ao atingir o nível de classe 50, sacrifica a própria visão para melhorar os sentidos, aumentando a velocidade de ataque (+11%).
+- Purificação Solar, Lunar e Estelar ():  Reduz a penalidade da visão causada pela Sombra Solar, Lunar e Estelar.
+- Eclipse Lunar (New Moon Kick): Causa dano físico corpo a corpo nos oponentes na área ao seu redor. Após o ataque, o usuário entra no estado de Penumbra por 15 segundos.
+- Chute Lunar (Full Moon Kick): Só pode ser usada no estado de Penumbra. Cancela o status de Penumbra para causar dano físico corpo a corpo nos oponentes na área ao seu redor.
+- Chuva Estelar (Falling Stars): A cada ataque físico corpo a corpo, haverá a chance de autoconjurar uma Estrela Cadente contra os oponentes que estão ao seu redor e marcados com a Marca Estelar.
+- Explosão Solar (Solar Explosion): Só pode ser ativada 2 segundos após usar Chute Solar. Cria uma grande explosão, causando dano físico corpo a corpo nos oponentes da área.
 
-### Espiritualista (Soul Linker) | Ceifadores de Almas (Soul Reaper)
+### Espiritualistas (Soul Linker) | Ceifadores de Almas (Soul Reaper)
+
+ATENÇÃO: A evolução para Espiritualista já está disponível, mas a evolução para Ceifador de Almas só será liberada Fevereiro/2026 em de acordo com o [Roadmap](https://www.gnjoylatam.com/pt/2025serviceroadmap) de pré lançamento.
 
 Apelidos: SL, SR, Espiritualista
 
@@ -416,14 +454,13 @@ Habilidades de destaque:
 -  (): 
 -  (): 
 
-## Justiceiro (Gunslinger) | Insurgente (Rebel)
+## Super Aprendiz | Super Aprendizes EX (Expanded Super Novice)
 
-## Super Aprendiz
-
+SEM PREVISAO DE LANÇAMENTO
 
 # Classe Doram
 
-- Em breve
+SEM PREVISAO DE LANÇAMENTO
 
 # Transclasses
 
