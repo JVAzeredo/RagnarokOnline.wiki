@@ -357,15 +357,22 @@ Apelidos: Sinx, Guillotine, Sicário, Algoz
 
 link de build/guia: [Build Sinx](https://www./)
 
-Texto
+Melhorando suas técnicas milenares de luta corpo a corpo, os Sicários continuam vivendo e andando nas sombras, sempre sorrateiros e dispostos a salvar a própria pele. Se antes eram capazes de dominar as técnicas de uso do veneno, agora são peritos em toxinas e profundos conhecedores de ervas venenosas. Torne-se um mestre dos venenos, incapacitando seus inimigos com novas e mortíferas misturas.
+
+Sicários assim como a outra evolução do Gatuno, são classes furtivas, entretanto o sicário se especializa em ataques rápidos com danos massivos, se aproveitando de venenos para aumentar ainda mais seu dano e debilitar os oponentes. Suas principais armas são Adagas e Katares. Uma propriedade especial dessa classe é que sua chance de dano crítico é dobrado com o uso de Katares. Possuem tanto builds de ataque basico, quanto de habilidades.
 
 Habilidades de destaque:
 
--  (): 
--  (): 
--  (): 
--  (): 
--  (): 
+- Furtividade (Cloaking): Esconde-se nas sombras permitindo a movimentação. Nos dois primeiros níveis, só pode ser ativada próxima a paredes ou muros. Aumentar o nível da habilidade melhora a velocidade de movimento reduzida enquanto se esconde.
+- Lâminas Destruidoras (Sonic Blow): Usa o katar para desferir 8 ataques sucessivos contra um alvo, causando dano físico corpo a corpo e com chances de infligir atordoamento. Se o oponente estiver com o HP menor que 50%, o dano aumenta 1,5 vezes.
+- Destruidor de Almas (Soul Destroyer): Atinge a alma do alvo com toda sua força, causando dano físico a distância.
+- Encantar com Veneno Mortal (Enchant Deadly Poison): Derrama uma Garrafa de Veneno Mortal na arma, garantindo um bônus de ATQ. Cada ataque físico causado terá chance de infligir, por 30 segundos, Envenenamento Mortal no oponente.
+- Perícia com Katar Avançada (Advanced Katar Mastery): Aumenta o dano físico ao usar armas do tipo Katar.
+- Criar Toxina (New Poison Creation): Cria toxinas a partir de ingredientes e de acordo com o nível de Pesquisa de Toxinas aprendido.
+- Aplicar Toxina (Poisonous Weapon): Derrama uma toxina na arma para ganhar um bônus de dano físico corpo a corpo. Enquanto a toxina estiver ativa, você receberá efeitos positivos de acordo com o veneno escolhido. Ao realizar ataques básicos, haverá chance de intoxicar o alvo de acordo com a toxina selecionada, causando efeitos negativos adversos. [Exemplos de venenos](https://browiki.org/wiki/Aplicar_Toxina)
+- Ocultação (Cloaking Exceed): Entra em um estado de esconderijo que impede a detecção até de insetos e demônios. Enquanto ativa, drena SP por segundo e permite receber até 3 ataques sem cancelar o efeito
+- Lâminas de Loki (Rolling Cutter): Gira o katar para causar dano físico corpo a corpo nos oponentes ao redor. O personagem receberá 1 Ponto de Rotação para cada rodopio, num máximo de 10 pontos. Os pontos duram 10 segundos e podem ser usados em Castigo de Loki.
+- Lâminas Retalhadoras (Cross Impact): Avança até o alvo para causar dano físico corpo a corpo. É possível causar dano crítico com a habilidade. A chance do ataque crítico é igual à metade do CRIT do usuário.
 
 ### Arruaceiro (Rogue) | Desordeiro (Stalker) | Renegado (Shadow Chaser)
 
@@ -373,15 +380,20 @@ Apelidos: SC, Renegado, Desordeiro, Stalker
 
 link de build/guia: [Build Renegado](https://www./)
 
-Texto
+Três arruaceiros estudiosos em particular, especializados em arqueologia, geometria, matemática e armadilhas, descobriram pinturas nas paredes de uma antiga ruína na outra dimensão que escondia valorosos segredos. Assim nasceu a arte das sombras e os primeiros Renegados, viva à margem da sociedade, usando as sombras e criativas estratégias de combate para estar sempre um passo à frente de seus inimigos. Cause efeitos negativos e faça suas pinturas afetarem o mundo à sua volta. Domine truques e furtividade para escapar de qualquer enrascada.
+
+Renegados são uma classe furtiva, mas ao contrário da outra evolução de gatuno, eles focam em serem disruptivos e imprevisíveis. A característica mais marcante dessa classe é a habilidade de copiar habilidades de outras classes, podendo copiar qualquer habilidade que cause dano. Portanto, juntando isso com seu controle de grupo e habilidades de dano, eles podem ser uma classe extremamente versátil. É uma das classes do jogo com mais opções de builds. Recomendo cautela ao escolher porque com esse tanto de possibilidade é fácil se perder.
 
 Habilidades de destaque:
 
--  (): 
--  (): 
--  (): 
--  (): 
--  (): 
+- Mimetismo (): Enquanto estiver ativa, drena SP por segundo e permite copiar uma habilidade ofensiva que conjuraram em você. O nível de Mimetismo determina o nível da habilidade copiada. Habilidades aprendidas consomem 30% a mais de SP.
+- Desejo das Sombras (): Mantém um desejo vindo das Trevas. Aumenta o ATQM e tem chance de autoconjurar magias. A autoconjuração ocorre ao realizar ataques físicos corpo a corpo ou à distância. Apenas habilidades mágicas copiadas por Plágio ou Mimetismo serão autoconjuradas. O nível de Desejo das Sombras determinará o nível da magia autoconjurada.
+- Ofensiva Fatal (): Ameaça um alvo, afetando oponentes ao redor dele. Causa dano físico corpo a corpo. Aumentar o nível da habilidade reduz a penalidade da Precisão do ataque.
+Se usada com adagas, o dano é dobrado.
+- Disparo Triplo (): Atira 3 flechas para desenhar um triângulo. Causa dano físico a distância em um alvo único.
+- Máscara da Melancolia (): Veste uma máscara no alvo, concedendo a chance de reduzir a velocidade de ataque e a precisão. O alvo afetado terá a montaria, a ave, o worg, o homunculus e o mascote removido.
+- Máscara da Vulnerabilidade (): Veste uma máscara no alvo, concedendo a chance de reduzir o HP máximo e remover o escudo e a arma, impedindo que sejam equipados até o término do efeito.
+- Vínculo Sombrio ():Esconde-se na sombra de um personagem, direcionando um número de ataques recebidos para o alvo. Enquanto estiver ativa, drena o SP do usuário por segundo e haverá uma chance a cada 2 segundos do efeito ser removido ao se aproximar de habilidades de detecção.
 
 # Classes Expandidas
 
