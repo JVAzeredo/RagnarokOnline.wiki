@@ -176,15 +176,19 @@ Apelidos: Não tem (Mecânico ou Mechanic mesmo)
 
 link de build/guia: [Build Mecânico](https://www./)
 
-Texto
+Ferreiros podem escolher entre dois caminhos: o de forjar armas poderosas e elementais ou de possuir uma força descomunal capaz de derrotar os maiores adversários. São capazes de realizar grande dano físico caso optem por seguir por este caminho, mas também podem optar por fabricar e melhorar equipamentos.
+
+Ao evoluírem para Mecânicos, ganham acesso ao M.E.C.H.A. (Mecanismo Especial de Combate com Habilidade Arcana), um robô gigante que abrem opções de habilidades interessantes, além de aumentarem ainda mais sua perícia com machados. Geralmente optam por dois caminhos: o primeiro, focado em dar dano de longa distância com seus robôs, além de dar suporte ao grupo e ser capaz de dar grande dano em área; e um segundo, focado em combate corpo-a-corpo e dano massivo.
 
 Habilidades de destaque:
 
--  (): 
--  (): 
--  (): 
--  (): 
--  (): 
+- Aprimorar Armamento (Upgrade Weapon): Permite refinar armas do inventário usando minérios. A chance de sucesso é a mesma dos NPCs de refino, mas aumenta 0,5% a cada nível de classe acima do 50.
+- Força Violentíssima (Maximum Power-Thrust):Consome uma quantia em zenys para aumentar o ataque físico do usuário.
+- Choque do Carrinho (High Speed Cart Ram): Enquanto Impulso no Carrinho estiver ativo, consome zenys para jogar o carrinho contra o alvo. Causa dano físico corpo a corpo com chance de infligir atordoamento.
+- Fúria do Furacão (Axe Tornado): Rodopia o machado para causar dano físico corpo a corpo nos oponentes ao seu redor.
+- Licença de Pilotagem (Madogear License) : Permite pilotar um M.E.C.H.A, melhorando o ATQ e a velocidade de movimento por nível aprendido. Enquanto pilota, você recebe alguns bônus. Se o M.E.C.H.A. receber danos físicos ou mágicos, poderá sofrer de superaquecimento.
+- Canhão (Arm Cannon): Dispara uma bala de canhão contra um alvo. Causa dano físico a distância que ignora a DEF e a esquiva dos oponentes ao redor.
+- Gás Criogênico (Ice Launcher): Espalha gás para causar dano físico a distância com chances de infligir hipotermia e congelamento nos alvos próximos enquanto pilota um M.E.C.H.A.
 
 ### Alquimista (Alchemist) | Criador (Biochemist) | Bioquímico (Geneticist)
 
@@ -192,15 +196,20 @@ Apelidos: Criador, Biolo, Genetic
 
 link de build/guia: [Build Bioquímico](https://www./)
 
-Texto
+Alquimistas são especializados em poções e na criação da vida. São uma classe versátil, podendo ser voltados completamente para suporte e criação de poções ou para dano em área. Também podem criar um Homunculus, uma espécie de monstro alquímico que pode auxiliar em diversas tarefas.
+
+Quando evoluem para Bioquímicos, ganham acesso a poções mais potentes, além de poderem criar monstros planta e terem acesso à magias de dano em área bem fortes. Uma classe extremamente versátil, podendo ser voltada para dano em área, dano em alvo único ou suporte. Fazendo todas essas funções muito bem, seu maior problem é o custo de manutenção de seus itens consumíveis, para manter essa performance. Mesmo sem eles, performa muito bem.
 
 Habilidades de destaque:
 
--  (): 
--  (): 
--  (): 
--  (): 
--  (): 
+- Preparar Poção (Prepare Potion): Permite criar poções a partir de itens definidos pelo manual de criação. Aumentar o nível da habilidade melhora as chances de sucesso.
+- Criar Homunculus (Call Homunculus): Chama um Homunculus vaporizado a partir de uma Semente da Vida. Se você não tiver um Homunculus, então será consumido um Embrião para criar um aleatoriamente.
+- Proteção Química Total (Full Chemical Protection): Usa uma cera especial para revestir a arma, o escudo, o equipamento para cabeça e a armadura, impedindo-os de serem quebrados ou removidos por habilidades.
+- Bomba Ácida (Acid Bomb): Combina o Frasco de Ácido com o de Fogo Grego. Causa dano físico à distância, com chance de quebrar a Arma ou a Armadura do oponente. Quanto maior o nível da habilidade, mais golpes serão infligidos.
+- Canhão de Prótons (Cart Cannon): Dispara uma bala de um canhão equipado no carrinho. Causa dano físico a distância que ignora DEF do alvo e dos oponentes próximos.
+- Grito da Mandrágora (Mandragora Howling):Puxa uma mandrágora da terra, soltando um grito agudo ao redor do usuário, concedendo a chance de reduzir a INT, drenar o SP e aumentar o tempo de conjuração fixo dos oponentes.
+- Planta Infernal (Hell Plant): Instala uma planta carnívora na sua armadura. Oponentes que estiverem 5x5 células ao seu redor, receberão dano físico corpo a corpo a cada 0,3 segundos.
+- Propulsão do Carrinho (Cart Boost): Pega impulso com o carrinho, aumentando o ATQ e dobrando a velocidade de movimento.
 
 ## Noviço (Acolyte)
 
@@ -216,15 +225,26 @@ Apelidos: AB, Sumo, Sacer
 
 link de build/guia: [Build AB](https://www./)
 
-Texto
+Conhecidos por serem uma das melhores classes de suporte do jogo. Têm acesso a diversas magias de cura e buffs. São excelentes em matar monstros do tipo morto-vivo, sombrio e demônios, já que possuem magias com alta capacidade de dano sagrado. Um dos personagens com o maior número de habilidades do jogo.
+
+ao evoluírem para Arcebispos, conseguem melhorar ainda mais os atributos dos aliados com magias mais eficientes, além de possuírem um enorme poder de cura. Seus buffs passam a afetar o grupo inteiro com um único cast. Ganham algumas habilidades de dano em área com controle de grupo.
 
 Habilidades de destaque:
 
--  (): 
--  (): 
--  (): 
--  (): 
--  (): 
+- Portal (): Abre um portal que teleporta até 8 personagens para outro lugar. Consome 1 Gema Azul.
+- Curar (Heal): Recupera HP dos personagens e causa dano mágico de propriedade sagrado em monstros de propriedade maldito. 
+- Aumentar Agilidade (Increase Agility): Aumenta a Agilidade do alvo, aumentando a velocidade de movimento e a esquiva.
+- Benção (Blessing): Abençoa um alvo com um bônus em DES, INT, FOR e um aumento na Precisão. Remove efeitos de petrificação e maldição.
+- Ressuscitar (Resurrection): Revive personagens mortos. Aumentar o nível da habilidade permite levantar personagens com mais HP recuperado.
+- Lex Aeterna (Lex Aeterna): Enfraquece o alvo, fazendo-o receber o dobro de dano no próximo ataque, cancelando o efeito em seguida.
+- Kyrie Eleison: Envolve o alvo em uma barreira que bloqueia danos físicos. O efeito termina quando a duração acabar, ao atingir o limite de bloqueios ou quando a barreira sofrer dano baseado no HP máximo do personagem.
+- Assumptio (Assumptio): Abençoa o alvo, aumentando a DEF e a Cura recebida.
+- Magnus Exorcismus (Magnus Exorcismus): Cria no chão a grande cruz que emite uma luz a cada 3 segundos. Cada luz causa dano mágico da propriedade Sagrado contra todas as raças que se aproximarem. Em oponentes das raças Demônio / Morto-Vivo e oponentes de propriedades Sombrio / Maldito receberão mais dano.
+- Sacramentum (Sacrament): Temporariamente reduz o tempo de conjuração fixa das habilidades.
+- Sopro Divino (Coluseo Heal): Conjura Curar no maior nível aprendido em todos os membros do grupo ao redor. A efetividade de cura é aumentada conforme o número de membros.
+- Cantocandidus (Cantocandidus): Conjura Aumentar Agilidade no maior nível aprendido em todos os membros do grupo ao redor
+- Clementia (Clementia): Conjura Bênção no maior nível aprendido em todos os membros do grupo ao redor.
+- Adoramus (Adoramus): Causa dano mágico de propriedade Sagrado. Se Ancila estiver ativa, a propriedade será Neutro
 
 ### Monge (Monk) | Mestre (Champion) | Shura (Sura)
 
@@ -232,15 +252,20 @@ Apelidos: Shura, Monk
 
 link de build/guia: [Build Shura](https://www./)
 
-Texto
+Com bastante disciplina, monges continuaram seu treinamento enquanto faziam boas ações, o que fez com que os outros lhes dessem as boas vindas e passassem a vê-los com novos olhos, abandonando o preconceito inicial. Assim, os Shuras passaram a ser chamados de "Deuses da Guerra". Treine corpo e mente e domine seu ki para que seus poderes físicos ultrapassem os limites humanos e assim torne-se um novo tipo de campeão divino!
+
+Shuras são ramificaçãos do noviço voltada para o combate corpo a corpo, com habilidades de dano em área e de alvo único com danos esmagadores. Podem ser feitos para tankar ou causar dano massivo, dependendo da build escolhida. Em ambos os casos, a classe possue a habilidades excelente para isso. Pode ser feitos para combos (habilidades que so podem ser usadas após outras habilidades especificas) ou para uso constante de habilidades.
 
 Habilidades de destaque:
 
--  (): 
--  (): 
--  (): 
--  (): 
--  (): 
+- Invocar Esfera Espiritual (Summon Spirit Sphere): Invoca uma esfera que flutua ao redor do personagem, concedendo ATQ +3 por esfera.
+- Furia Interior (Fury): Desperta o poder interno para aumentar o CRIT. Enquanto estiver ativa, regeneração natural de SP -50%.
+- Punho Supremo de Asura (Guillotine Fist): Só pode ser usado no estado de Fúria Interior. Executa o golpe final, consumindo todas as Esferas Espirituais e o SP restante para causar dano físico corpo a corpo que ignora a esquiva e a DEF do alvo. Após o ataque, o personagem ficará 3 segundos sem poder recuperar o SP de qualquer meio.
+- Corpo Fechado (Mental Strength): Reduz danos físicos e mágicos recebidos em 90%. Enquanto estiver ativa, velocidade de ataque -25%, impossibilita a conjuração de habilidades e velocidade de movimento reduzida.
+- Soco Furação (Sky Blow): Faz uma rotação com os punhos. Causa dano físico corpo a corpo nos oponentes ao seu redor.
+- Portões do Inferno (Gates of Hell): Abre os portões do submundo para causar dano físico a distância de propriedade Neutro no alvo. Quanto menor o seu HP, maior será o dano infligido. Pode ser usada em combo após Ruína, causando dano maior
+- Punho do Dragão (Dragon Combo): Atinge um alvo único com seu punho. Causa dano físico corpo a corpo com chance de infligir Atordoamento. Também pode ser usada como combo, após Combo Triplo e antes de Ruína.
+- Dragão Ascendente (Rising Dragon): Eleva a mente e o corpo para entrar em Fúria Interior. Invoca um número de esferas espirituais maior que o limite e aumenta o HP e SP máximo.
 
 ## Arqueiro (Archer)
 
@@ -256,15 +281,22 @@ Apelidos: Ranger, Sentinela, Sniper
 
 link de build/guia: [Build Sentinela](https://www./)
 
-Texto
+Mais próximos da natureza, os Sentinelas aguçam seus instintos para usar o ambiente a seu favor. Podem vivenciar as mais diversas experiências, masterizando o arco ou aprimorando as armadilhas, sempre acompanhado do seu fiel animal: seja a Coruja ou o Worg. Ainda que tenham fragilidades, os Sentinelas conseguem causar danos devastadores em uma grande área.
+
+Sentinelas são a evolução do arqueiro voltada a dano em área e velocidade de ataque. Podem também seguir pela linha de armadilhas, que dão danos razoáveis e auxiliam no controle de grupo, mas nesse caso se colocam um pouco mais perto do combate. Suas builds de velocidade de ataque tambem contam com a ajuda de um animal de combate, no caso do caçador, um falcão e no caso do Sentinela um Worg (Lobo gigante).
 
 Habilidades de destaque:
 
--  (): 
--  (): 
--  (): 
--  (): 
--  (): 
+- Instalar Armadilha (Ankle Snare): Prepara uma armadilha para imobilizar o alvo que pisar nela.
+- Caminho do Vento (Wind Walker): Orienta as direções do ar para aumentar a velocidade de movimento e a esquiva de todos os membros do grupo.
+- Visão Real (Falcon Eyes): Aguça a visão para aumentar o ATQ, CRIT, Precisão e adicionar +5 em todos os atributos.
+- Ataque Aéreo (Blitz Beat): Ordena a ave a realizar até 5 voos em um alvo, causando um dano físico a distância que ignora a esquiva e atinge oponentes próximos. Aprender a habilidade concede uma chance de ser autoconjurada ao realizar ataques físicos a distância.
+- Tiro Preciso (Sharp Shooting): Foca a mira no alvo, atirando uma flecha afiada no alvo e em oponentes ao redor.. É possível causar dano crítico com a habilidade.
+- Disparo Selvagem (Fear Breeze): Aumenta o dano de Disparo Certeiro e Tempestade de Flechas. Ao realizar ataques físicos a distância, concede a chance de disparar flechas adicionais. Quando isso acontecer, haverá uma chance de atingir o alvo mais vezes, limitado pelo nível da habilidade.
+- Tempestade de Flechas (Arrow Storm): Atira flechas no alvo, causando dano físico a distância nos oponentes ao redor.
+- Montaria em Worg (Warg Ride): Permite montar em um Worg, aumentando a velocidade de movimento.
+- (Warg Strike): Ordena o Worg a atacar o alvo, causando dano físico a distância. Aprender a habilidade concede uma chance de ser autoconjurada ao realizar ataques físicos.
+- Armadilha Incendiária (Fire Trap): Instala uma armadilha no chão, causando 100% de dano físico de propriedade fogo com chance de infligir incêndio nos oponentes próximos.
 
 ### Bardo ou Odalisca (Bard or Dancer) | Menestrel ou Cigana (Minstrel or Gypsy) | Trovador ou Musa (Maestro or Wanderer)
 
