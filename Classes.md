@@ -384,16 +384,21 @@ Três arruaceiros estudiosos em particular, especializados em arqueologia, geome
 
 Renegados são uma classe furtiva, mas ao contrário da outra evolução de gatuno, eles focam em serem disruptivos e imprevisíveis. A característica mais marcante dessa classe é a habilidade de copiar habilidades de outras classes, podendo copiar qualquer habilidade que cause dano. Portanto, juntando isso com seu controle de grupo e habilidades de dano, eles podem ser uma classe extremamente versátil. É uma das classes do jogo com mais opções de builds. Recomendo cautela ao escolher porque com esse tanto de possibilidade é fácil se perder.
 
+Para renegados são comuns builds de autocast de magias copiadas, builds de arcos, de espadas com habilidades copiadas, de adagas e algumas outras.
+
 Habilidades de destaque:
 
-- Mimetismo (): Enquanto estiver ativa, drena SP por segundo e permite copiar uma habilidade ofensiva que conjuraram em você. O nível de Mimetismo determina o nível da habilidade copiada. Habilidades aprendidas consomem 30% a mais de SP.
-- Desejo das Sombras (): Mantém um desejo vindo das Trevas. Aumenta o ATQM e tem chance de autoconjurar magias. A autoconjuração ocorre ao realizar ataques físicos corpo a corpo ou à distância. Apenas habilidades mágicas copiadas por Plágio ou Mimetismo serão autoconjuradas. O nível de Desejo das Sombras determinará o nível da magia autoconjurada.
-- Ofensiva Fatal (): Ameaça um alvo, afetando oponentes ao redor dele. Causa dano físico corpo a corpo. Aumentar o nível da habilidade reduz a penalidade da Precisão do ataque.
-Se usada com adagas, o dano é dobrado.
-- Disparo Triplo (): Atira 3 flechas para desenhar um triângulo. Causa dano físico a distância em um alvo único.
-- Máscara da Melancolia (): Veste uma máscara no alvo, concedendo a chance de reduzir a velocidade de ataque e a precisão. O alvo afetado terá a montaria, a ave, o worg, o homunculus e o mascote removido.
-- Máscara da Vulnerabilidade (): Veste uma máscara no alvo, concedendo a chance de reduzir o HP máximo e remover o escudo e a arma, impedindo que sejam equipados até o término do efeito.
-- Vínculo Sombrio ():Esconde-se na sombra de um personagem, direcionando um número de ataques recebidos para o alvo. Enquanto estiver ativa, drena o SP do usuário por segundo e haverá uma chance a cada 2 segundos do efeito ser removido ao se aproximar de habilidades de detecção.
+- Plágio (Plagiarism): Ao sofrer dano de uma habilidade ofensiva, permite copiá-la para ser usada. Habilidades copiadas aparecem na aba [Variados] da árvore de habilidades. Aumentar o nível de Plágio melhora a velocidade de ataque e permite copiar magias no mesmo nível.
+- Preservar (Preserve): Por 10 minutos, impede que habilidades sejam copiadas por Plágio, evitando perder a última habilidade aprendida.
+- Espreitar (Stealth): Torna o usuário invisível, após 10 segundos invisível, um bônus de FOR será concedido por 30 segundos. Enquanto estiver ativa, a velocidade de movimento é reduzida e um pouco de SP será drenado a cada 10 segundos.
+- Remoção Total (Full Divestment): Tenta remover a armadura, a arma, o equipamento para cabeça e o escudo do oponente, impedindo-o de equipá-los temporariamente. Em monstros, reduz o ATQ em 10% e a DEF em 30%.
+- Mimetismo (Reproduce): Enquanto estiver ativa, drena SP por segundo e permite copiar uma habilidade ofensiva que conjuraram em você. O nível de Mimetismo determina o nível da habilidade copiada. Habilidades aprendidas consomem 30% a mais de SP.
+- Desejo das Sombras (Shadow Spell): Aumenta o ATQM e tem chance de autoconjurar magias. A autoconjuração ocorre ao realizar ataques físicos corpo a corpo ou à distância. Apenas habilidades mágicas copiadas por Plágio ou Mimetismo serão autoconjuradas. O nível de Desejo das Sombras determinará o nível da magia autoconjurada.
+- Ofensiva Fatal (Fatal Menace): Ameaça um alvo, afetando oponentes ao redor dele. Causa dano físico corpo a corpo. Aumentar o nível da habilidade reduz a penalidade da Precisão do ataque. Se usada com adagas, o dano é dobrado.
+- Disparo Triplo (Triangle Shot): Atira 3 flechas para desenhar um triângulo. Causa dano físico a distância em um alvo único.
+- Máscara da Melancolia (Masquerade-Gloomy): Veste uma máscara no alvo, concedendo a chance de reduzir a velocidade de ataque e a precisão. O alvo afetado terá a montaria, a ave, o worg, o homunculus e o mascote removido.
+- Máscara da Vulnerabilidade (Masquerade-Weakness): Veste uma máscara no alvo, concedendo a chance de reduzir o HP máximo e remover o escudo e a arma, impedindo que sejam equipados até o término do efeito.
+- Vínculo Sombrio (Shadow Formation):Esconde-se na sombra de um personagem, direcionando um número de ataques recebidos para o alvo. Enquanto estiver ativa, drena o SP do usuário por segundo e haverá uma chance a cada 2 segundos do efeito ser removido ao se aproximar de habilidades de detecção.
 
 # Classes Expandidas
 
