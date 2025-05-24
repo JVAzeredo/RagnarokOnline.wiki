@@ -304,15 +304,44 @@ Apelidos: Não tem (Trovador/Musa ou Maestro/Wanderer mesmo)
 
 link de build/guia: [Build Trovador](https://www./)
 
-Texto
+Trovador ou Musa são os artistas do mundo de Ragnarok, sempre prontos para alegrar o ambiente com suas músicas e danças. Eles são a única classe a usar instrumentos musicais, podem também usar arcos e adagas. Ao evoluírem, ganham acesso a diversos buff em área para o grupo.
+
+A escolha entre Trovador ou Musa, se dá logo na criação do personagem pois evoluirem personagens masculinos se tornas Bardos, Menestréis e depois Trovoadores, enquanto os femininos se tornam Odaliscas, Ciganas e depois Musas. Ambos possuem habilidades de buff em área e tem acesso a um conjunto de habilidades iguais. Entretanto existe também, um conjunto de habilidades que são exclusivas de cada um deles.
+
+Atenção ao escolher as habilidades. Algumas musicas e danças não podem ser usadas em conjunto. Caso tenha dúvidas, consulte um guia, wiki ou a comunidade.
 
 Habilidades de destaque:
 
--  (): 
--  (): 
--  (): 
--  (): 
--  (): 
+- Comuns a ambas evoluções:
+  - Banquete de Njord (Mental Sensing): Inicia um dueto ganancioso. O usuário e membros do grupo receberão mais experiência de base e de classe ao derrotar monstros. Só pode ser executada por 1 Bardo e 1 Odalisca ou evoluções
+  - Vulcão de Flechas (Arrow Vulcan): Dispara uma metralhadora de flechas em um único alvo. Causa dano físico a distância de acordo com a propriedade da munição equipada.
+  - Temporal de Flechas (Severe Rainstorm): Cria um temporal que dura 3,3 segundos. Causa dano físico a distância a cada 0,3 segundos. Atinge oponentes dentro da área até 12 vezes.
+  - Ressonância (Reverberation): Reverbera uma onda sonora no alvo e em oponentes próximos. Causa dano mágico de acordo com a propriedade da flecha equipada. Consome 5 flechas.
+  - Canção de Frigga (Frigg's Song): Canta para a Deusa da fertilidade. Todos os personagens ao redor terão o o HP máximo e a cada 1 segundo, eles irão regenerar o HP.
+  - Ode a Hela (Gloomy Shyness): Alvos afetados terão um aumento no custo de SP, na conjuração fixa, redução de velocidade de ataque e esquiva. Pequena chance de causar Depressão. Só pode ser usada em mapas de PvP e Guerra do Emperium.
+
+- Específicas de Trovoador:
+  - Poema de Bragi (Magic Strings): O usuário e membros do grupo terão uma redução no o tempo de Conjuração variável e de pós-conjuração
+  - Maçãs de Idun (Song of Lutie): O usuário e membros do grupo terão um bônus de HP máx. e na Cura recebida.
+  - Piada Infame (Unbarring Octave): Conta uma piada para tentar infligir Congelamento na tela do usuário. Em mapas de PvP, pode afetar oponentes e aliados (1% de chance). 
+  - Harmonizar (Harmonize): Reduz todos os atributos do usuário e do oponente.
+  - Sinfonia dos Ventos (Windmill Rush): Todos os membros do grupo na tela do usuário receberão um bônus de ATQ e terão a velocidade de movimento aumentada em 25%.
+  - Canção de Balder (Echo Song): Todos os membros do grupo na tela do usuário receberão um bônus de DEF.
+
+- Específicas de Musa:
+  - Dança do Ventre (Hip Shaker): Tem chance de drenar o SP dos oponentes na área de 9x9 células ao seu redor. Só pode ser usada em mapas de PvP e Guerra do Emperium.
+  - Escândalo (Dazzler): Grita com todas as suas forças para tentar infligir Atordoamento na tela da usuária. Em mapas de PvP, pode afetar oponentes e aliados (1% de chance)
+  - Dança Cigana (Gypsy's Kiss): A usuária e membros do grupo terão um bônus de SP máx. e redução no consumo de SP das habilidades.
+  - Ritmo Contagiante (Swing Dance): Todos os membros do grupo terão o movimento acelerado em 40% e velocidade de ataque aumentada. Eles também terão a conjuração fixa reduzida.
+  - Balada Sinfônica (Lover Symphony): Aumenta a DEFM e a resistência às propriedades Fantasma e Sagrado dos membros do grupo.
+  - Serenata ao Luar (Moonlight Serenade): Aumenta o ATQM dos membros do grupo.
+
+<ins>Obs:</ins> As habilidades exclusivas adquiridas na evolução de bardo e odalisca podem ser usadas por ambas as classes APENAS se o personagem estiver sob o buff do espiritualista chamado Espírito dos Artistas.</br>Descrição do buff: Permite que Bardos aprendam danças de Odaliscas e vice-versa, de acordo com as habilidades maximizadas:
+
+- Assovio ←→ Sibilo
+- Crepúsculo Sangrento ←→ Não me Abandones
+- Poema de Bragi ←→ Beijo da Sorte
+- Maçãs de Idun ←→ Dança Cigana
 
 ## Gatuno (Thief)
 
