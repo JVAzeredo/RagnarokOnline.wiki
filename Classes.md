@@ -522,15 +522,23 @@ Apelidos: SL, SR, Espiritualista
 
 link de build/guia: [Build SL](https://www./)
 
-Texto
+Espiritualistas são uma classe mágica. Podem utilizar diversas habilidades de Espírito, que são únicas para cada classe e suas evoluções, dando bônus e permitindo o uso de habilidades únicas. Também possuem habilidades Es, que só podem ser utilizadas em monstros, dando debuffs poderosos e grande dano mágico; e habilidades Ka, que só podem ser utilizadas em si mesmos, aumentando as defesas próprias. Usualmente, usuários desta classe podem optar por fazer builds mais tank, suporte ou dano, tanto para PvP/WoE como para PvM.
+
+Havia uma Espiritualista que queria obter um conhecimento mais aprofundado sobre as Almas, portanto, ela seguiu até Nifflheim, o reino dos mortos. Durante muitos anos estudando, ela finalmente compreendeu a energia das Almas e conseguiu realizar diversos feitos, como conectar as Almas entre si ou ceifar a Alma de uma pessoa.
 
 Habilidades de destaque:
 
--  (): 
--  (): 
--  (): 
--  (): 
--  (): 
+- Eska (Eska): Reduz as velocidades de movimento e de ataque de um monstro, fixando os valores de DEF em 90 e DEFM entre 0 a 90.
+- Eske (Eske): Força um monstro a ficar com DEF -50% e ATQ +300%.
+- Esma (Esma): Após conjurar Estin, Estun, Eske ou Eswhoo, o personagem terá 3 segundos para invocar círculos espirituais que causam dano mágico no alvo.
+- Kaahi (Kaahi): Protege o personagem com energia espiritual, drenando SP para recuperar HP ao ser alvo de ataques físicos.
+- Kaite (Kaite):Protege o personagem com energia espiritual, concedendo 50% de chance de refletir magias de alvo único. Magias de cura lançadas no personagem não terão efeito e serão refletidas. Enquanto estiver ativa, você recebe 400% a mais de dano físico.
+- Espírito do [Nome da Classe] ([Class] Spirit): Só pode ser conjurado em alvos que pertençam à classe e evoluções correspondentes ao nome da habilidade. Imbui o alvo com alguns bônus específicos para cada classe, além de habilitar o uso de habilidades que só podem ser utilizadas enquanto o Link Espiritual estiver ativo.
+- Coletar Alma (Soul Collection): Permite atrair as almas que estão vagando pelo mundo para perto de você. Ganha 1 Alma a cada tempo determinado pelo nível da habilidade. Cada Alma concede ATQM +3 e duram 10 minutos.
+- Espírito das Sombras (Shadow Soul): Consome 1 alma para escravizar o espírito de um ser Sombrio no alvo. Concede um bônus de CRIT e aumenta a velocidade de ataque.
+- Necromancia (Evil Soul Curse): Através da técnica de manipulação dos mortos, consome 3 Almas para ter uma chance de infligir Assombração no alvo e oponentes ao redor de 7x7 células.
+- Necroexplosão (Curse Explosion): Cria uma explosão necrosante, causando dano mágico de propriedade Sombrio no alvo e em oponentes ao redor da área de 7x7 células. Se o alvo estiver sofrendo de Assombração, o dano causado será ainda maior.
+- Sifão Espiritual (Soul Explosion): Consome 10 Almas para queimar o espírito do oponente, causando uma grande explosão que drena o HP do alvo. O alvo precisa estar com algum Espírito ativo para funcionar. Só pode ser usada em ambientes de PvP e Guerra do Emperium.
 
 ## Super Aprendiz | Super Aprendizes EX (Expanded Super Novice)
 
